@@ -1383,3 +1383,83 @@ footer {
   }
 
 }
+
+
+/* =====================================================
+   NUESTRO EQUIPO
+===================================================== */
+.team-section {
+  background: #f7faff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.team-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e3eaf2;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(7, 26, 51, .06);
+  text-align: center;
+}
+
+.team-avatar {
+  width: 100%;
+  min-height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8f2fc, #d7e6f6);
+  color: #087cf0;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.team-info {
+  padding: 22px 18px 24px;
+}
+
+.team-info h3 {
+  margin: 0 0 8px;
+  color: #071a33;
+  font-size: 19px;
+}
+
+.team-info p {
+  margin: 0 0 14px;
+  color: #087cf0;
+  font-weight: 700;
+}
+
+.team-pending {
+  display: inline-block;
+  color: #6b7480;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .team-avatar {
+    min-height: 145px;
+    font-size: 38px;
+  }
+
+  .team-info {
+    padding: 16px 12px 18px;
+  }
+
+  .team-info h3 {
+    font-size: 16px;
+  }
+}
